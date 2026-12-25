@@ -1,0 +1,53 @@
+[
+  {
+    "id": "origenes",
+    "titulo": "Antes de Huacho: la memoria de Bandurria",
+    "categoria": "Historia antigua",
+    "ubicacion": "Huacho",
+    "resumen": "La costa guarda testimonios de sociedades que habitaron esta zona miles de años atrás.",
+    "texto": "La arquitectura y los restos domésticos de Bandurria revelan que la relación de las comunidades con el litoral tiene raíces profundas. El conjunto monumental, estudiado desde el siglo XX, ayuda a comprender la organización de sus habitantes y la importancia de proteger el patrimonio arqueológico.\nConservar estos espacios permite que futuras generaciones puedan seguir investigando y aprendiendo.",
+    "imagen": "/assets/bandurria.webp",
+    "alt": "Arquitectura de Bandurria",
+    "credito": "Santiago Rodríguez Campos · CC BY-SA 4.0",
+    "fotoFuente": "https://commons.wikimedia.org/wiki/File:Bandurria_sector_1.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fuenteNombre": "PromPerú – Bandurria",
+    "fuente": "https://target2.promperu.gob.pe/destinos/lima/huaura/zona-arqueologica-monumental-bandurria",
+    "mapa": "",
+    "consejo": ""
+  },
+  {
+    "id": "libertad",
+    "titulo": "Huaura y el camino a la independencia",
+    "categoria": "Memoria republicana",
+    "ubicacion": "Huaura",
+    "resumen": "El balcón histórico recuerda un episodio decisivo de la memoria independentista del Norte Chico.",
+    "texto": "La memoria de Huaura está estrechamente vinculada a la expedición libertadora de José de San Martín. El balcón, asociado al pronunciamiento del 27 de noviembre de 1820, es uno de los referentes históricos más conocidos de la provincia.\nConocer el museo y contrastar sus documentos con fuentes históricas permite comprender este episodio en su contexto.",
+    "imagen": "/assets/huaura.webp",
+    "alt": "Balcón de Huaura",
+    "credito": "Håkan Svensson (Xauxa) · CC BY-SA 3.0",
+    "fotoFuente": "https://commons.wikimedia.org/wiki/File:Huaura_Balcony_Liberty.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fuenteNombre": "MINCETUR – Balcón y Museo Histórico de Huaura",
+    "fuente": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=14521",
+    "mapa": "",
+    "consejo": ""
+  },
+  {
+    "id": "ciudad",
+    "titulo": "Huacho, ciudad frente al Pacífico",
+    "categoria": "Historia local",
+    "ubicacion": "Huacho",
+    "resumen": "La vida portuaria y el reconocimiento de Huacho como ciudad forman parte de su identidad.",
+    "texto": "El 10 de noviembre de 1874 Huacho fue elevado a la categoría de ciudad y ratificado como capital de la entonces provincia de Chancay, según el reporte de zonificación del Instituto Geofísico del Perú. Más adelante pasó a ser capital de Huaura.\nSu cercanía al mar y al valle explica buena parte de su desarrollo. Investigar los cambios del puerto y de sus barrios es una manera de recuperar la memoria local.",
+    "imagen": "/assets/hero.webp",
+    "alt": "Mirador de Huacho",
+    "credito": "Afrikaeditx · CC BY-SA 4.0",
+    "fotoFuente": "https://commons.wikimedia.org/wiki/File:2017_Playa_Huacho.jpg",
+    "licencia": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fuenteNombre": "IGP – Informe de zonificación de Huacho",
+    "fuente": "https://sigrid.cenepred.gob.pe/docs/PARA%20PUBLICAR/IGP/INFORME_HUACHO_IGP_ZONIFICACION_2014.pdf",
+    "mapa": "",
+    "consejo": ""
+  }
+]

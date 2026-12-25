@@ -5,7 +5,14 @@ const campos = ['id','titulo','categoria','ubicacion','resumen','texto','imagen'
 function normalizar(t=''){return String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
 function escapar(x=''){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function urlValida(x=''){try{const u=new URL(x);return ['https:','http:'].includes(u.protocol)?u.href:'';}catch{return '';}}
-function imagenValida(x=''){return urlValida(x)||(/^assets\/[a-zA-Z0-9._/-]+$/.test(x)&&!x.includes('..')?x:'')||(/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(x)?x:'');}
+function imagenValida(x=''){
+ if(typeof x!=='string')return '';
+ const relative=x.replace(/^\/(?=assets\/)/,'');
+ if(relative.startsWith('assets/')){
+  try{const parts=relative.split('/').map(decodeURIComponent);if(parts.some(p=>!p||p==='.'||p==='..'||/[\\/\u0000-\u001f]/.test(p)))return '';return parts.map(encodeURIComponent).join('/');}catch{return '';}
+ }
+ return urlValida(x)||(/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(x)?x:'');
+}
 function validarDatos(d){if(!d||!colecciones.every(k=>Array.isArray(d[k])))throw Error('El archivo debe contener destinos, historias y gastronomía.');
 const out={version:1};for(const k of colecciones){const ids=new Set();out[k]=d[k].map(x=>{if(!x||typeof x!=='object')throw Error('Entrada no válida.');const item={};for(const f of campos){if(x[f]!==undefined&&typeof x[f]!=='string')throw Error('Los campos deben ser texto.');item[f]=x[f]||'';}
 if(!item.id||!item.titulo.trim()||ids.has(item.id))throw Error('Hay fichas sin título o con identificador duplicado.');ids.add(item.id);return item;});}return out;}

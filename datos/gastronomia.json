@@ -1,0 +1,53 @@
+[
+  {
+    "id": "salchicha",
+    "titulo": "Salchicha huachana",
+    "categoria": "Tradición",
+    "ubicacion": "Huacho",
+    "resumen": "Un producto emblemático elaborado con saberes transmitidos entre generaciones.",
+    "texto": "La salchicha huachana es uno de los productos gastronómicos representativos de la ciudad. El inventario turístico de MINCETUR registra su tradición, sus festivales y su reconocimiento como producto emblemático. Puede disfrutarse como parte del desayuno huachano.",
+    "imagen": "",
+    "alt": "",
+    "credito": "",
+    "fotoFuente": "",
+    "licencia": "",
+    "fuenteNombre": "MINCETUR – Salchicha huachana",
+    "fuente": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=11221",
+    "mapa": "",
+    "consejo": ""
+  },
+  {
+    "id": "ceviche-pato",
+    "titulo": "Ceviche de pato",
+    "categoria": "Cocina local",
+    "ubicacion": "Provincia de Huaura",
+    "resumen": "Una preparación regional reconocida junto con la salchicha como parte de la gastronomía de bandera.",
+    "texto": "El ceviche de pato ocupa un lugar especial en la tradición gastronómica de Huaura. La ordenanza regional citada por MINCETUR reconoce su valor junto al de la salchicha huachana. Sus recetas pueden variar según las familias y cocineros locales.",
+    "imagen": "",
+    "alt": "",
+    "credito": "",
+    "fotoFuente": "",
+    "licencia": "",
+    "fuenteNombre": "MINCETUR – Reconocimientos gastronómicos",
+    "fuente": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=11221",
+    "mapa": "",
+    "consejo": ""
+  },
+  {
+    "id": "desayuno",
+    "titulo": "Desayuno huachano",
+    "categoria": "Costumbres",
+    "ubicacion": "Huacho",
+    "resumen": "Salchicha, tamal, relleno, chicharrón y café: una tradición familiar convertida en experiencia local.",
+    "texto": "El desayuno huachano reúne preparaciones tradicionales de la provincia. El estudio Desarrollo de Agronegocios en América Latina y el Caribe describe la presencia de salchicha, tamal, chicharrón, relleno y otros acompañamientos según la costumbre familiar.",
+    "imagen": "",
+    "alt": "",
+    "credito": "",
+    "fotoFuente": "",
+    "licencia": "",
+    "fuenteNombre": "Congreso del Perú – documento sobre agronegocios",
+    "fuente": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/F09E6E689595A0EF05257E220071CE89/%24FILE/DesarrolloAgronegocios_en_Am%C3%A9ricaLatinayCaribe.pdf",
+    "mapa": "",
+    "consejo": ""
+  }
+]

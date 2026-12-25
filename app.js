@@ -1,4 +1,21 @@
-const data=leerDatos();
+async function cargarDatosPublicados(){
+ const coleccionesPublicadas=await Promise.all(colecciones.map(async k=>{
+  const respuesta=await fetch('datos/'+k+'.json',{cache:'no-cache'});
+  if(!respuesta.ok)throw Error('No se pudo cargar '+k+' ('+respuesta.status+').');
+  const fichas=await respuesta.json();
+  if(!Array.isArray(fichas))throw Error('Formato de fichas no válido.');
+  const usados=new Set();
+  return fichas.filter(f=>f&&typeof f.titulo==='string'&&f.titulo.trim()).map(f=>{
+   const ficha={}; for(const campo of campos)ficha[campo]=typeof f[campo]==='string'?f[campo]:'';
+   const baseId=ficha.id||normalizar(ficha.titulo).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'ficha';
+   let id=baseId,n=2;while(usados.has(id))id=baseId+'-'+n++;
+   usados.add(id);ficha.id=id;return ficha;
+  });
+ }));
+ return validarDatos(Object.fromEntries(colecciones.map((k,i)=>[k,coleccionesPublicadas[i]])));
+}
+async function iniciar(){
+const data=await cargarDatosPublicados();
 const $=s=>document.querySelector(s);
 let categoria='Todos', consulta='';
 const filters=$('#filters'), grid=$('#destinations'), dialog=$('#detail');
@@ -26,3 +43,11 @@ $('#clearSearch').addEventListener('click',()=>{categoria='Todos';consulta='';$(
 $('#menuToggle').addEventListener('click',()=>{const open=$('#navigation').classList.toggle('open');$('#menuToggle').setAttribute('aria-expanded',open);});
 $('#navigation').addEventListener('click',()=>{$('#navigation').classList.remove('open');$('#menuToggle').setAttribute('aria-expanded','false');});
 renderDestinos();renderHistorias();renderFood();renderCreditos();
+
+}
+iniciar().catch(error=>{
+ console.error('Error al cargar los contenidos:',error);
+ document.querySelector('#resultCount').textContent='No se pudieron cargar los destinos. Actualiza la página o vuelve a intentarlo más tarde.';
+ document.querySelector('#stories').textContent='No se pudieron cargar las historias.';
+ document.querySelector('#food').textContent='No se pudieron cargar las fichas gastronómicas.';
+});

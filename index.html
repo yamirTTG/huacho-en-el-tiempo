@@ -7,9 +7,8 @@
 <meta name="theme-color" content="#123d47">
 <title>Huacho en el Tiempo | Turismo, historia y memoria</title>
 <link rel="stylesheet" href="estilos.css">
-<script src="contenidos.js" defer></script>
-<script src="comun.js" defer></script>
-<script src="app.js" defer></script>
+<script src="comun.js?v=1.1" defer></script>
+<script src="app.js?v=1.1" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -40,7 +39,7 @@
 <section class="wrap explore" id="destinos">
   <div class="section-heading"><div><p class="eyebrow"><span></span> TU PRÓXIMO DESCUBRIMIENTO</p><h2>Explora nuestra tierra</h2><p>Encuentra lugares para visitar en Huacho y sus alrededores.</p></div><div class="list-search"><span class="search-icon" aria-hidden="true"></span><input type="search" id="destinationSearch" aria-label="Buscar destinos" placeholder="Buscar lugares"></div></div>
   <div class="filterbar" id="filters" aria-label="Filtrar por categoría"></div>
-  <p class="result-count" id="resultCount" aria-live="polite"></p>
+  <p class="result-count" id="resultCount" aria-live="polite">Cargando destinos…</p>
   <div class="cards" id="destinations"></div>
   <div class="empty" id="empty" hidden><h3>No encontramos lugares</h3><p>Prueba con otra palabra o categoría.</p><button id="clearSearch">Limpiar filtros</button></div>
 </section>
@@ -59,7 +58,7 @@
 </section>
 <section class="wrap sources" id="fuentes"><h2>Fuentes y créditos</h2><p>Los textos son resúmenes originales de fuentes documentales. Confirma horarios, tarifas y condiciones de visita con las entidades responsables antes de viajar.</p><details><summary>Fuentes documentales y fotografías</summary><ul id="credits"></ul><p>Fotografías recortadas visualmente y optimizadas en formato WebP. Conservan su licencia indicada.</p></details></section>
 </main>
-<footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true"><i></i></span><span>Huacho<span class="brand-sub">EN EL TIEMPO</span></span></a><p>Turismo · Historia · Patrimonio<br><small>Guía independiente, no es un portal oficial.</small></p><div><a href="#destinos">Destinos</a><a href="#historias">Historias</a><a href="admin.html">Editor local</a></div></div></footer>
+<footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true"><i></i></span><span>Huacho<span class="brand-sub">EN EL TIEMPO</span></span></a><p>Turismo · Historia · Patrimonio<br><small>Guía independiente, no es un portal oficial.</small></p><div><a href="#destinos">Destinos</a><a href="#historias">Historias</a><a href="admin.html">Administrar contenido</a></div></div></footer>
 <dialog id="detail"><button class="close-dialog" id="closeDetail" aria-label="Cerrar ficha">×</button><div id="detailContent"></div></dialog>
 <noscript><p>Activa JavaScript para usar el buscador y consultar las fichas.</p></noscript>
 </body>
