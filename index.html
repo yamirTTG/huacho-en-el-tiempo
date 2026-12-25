@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora Huacho y la provincia de Huaura: destinos, patrimonio, historias y cultura local en una guía independiente.">
+<meta name="theme-color" content="#123d47">
+<title>Huacho en el Tiempo | Turismo, historia y memoria</title>
+<link rel="stylesheet" href="estilos.css">
+<script src="contenidos.js" defer></script>
+<script src="comun.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Huacho en el Tiempo, inicio"><span class="brand-icon" aria-hidden="true"><i></i></span><span>Huacho<span class="brand-sub">EN EL TIEMPO</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navigation">Menú</button>
+    <nav id="navigation" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#destinos">Destinos</a><a href="#historias">Historias</a><a href="#gastronomia">Gastronomía</a><a href="#acerca">El proyecto</a>
+    </nav>
+    <a class="nav-cta" href="#destinos">Explorar Huacho</a>
+  </div>
+</header>
+<main id="inicio">
+<section class="hero">
+  <div class="hero-photo" role="img" aria-label="Malecón Roca de Huacho frente al mar"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow light"><span></span> COSTA NORTE CHICA · PERÚ</p>
+      <h1>Un lugar,<br>mil <em>historias.</em></h1>
+      <p>Descubre Huacho más allá del mapa: su mar, sus paisajes y la memoria que guarda cada rincón.</p>
+      <form id="heroSearch" class="hero-search"><label class="sr" for="heroQuery">Busca un destino, distrito o tema</label><span class="search-icon" aria-hidden="true"></span><input id="heroQuery" placeholder="¿Qué te gustaría conocer?"><button type="submit">Buscar</button></form>
+      <a class="hero-link" href="#historias">Conoce las historias de nuestra tierra</a>
+    </div>
+    <div class="hero-note"><span class="pin">⌖</span><div><strong>Huacho, Perú</strong><small>Malecón Roca frente al Pacífico</small></div></div>
+  </div>
+  <a class="hero-credit" href="https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_Roca_-_Huacho.jpg" target="_blank" rel="noopener">Foto: Ando21 · CC BY-SA 4.0</a>
+</section>
+<section class="wrap explore" id="destinos">
+  <div class="section-heading"><div><p class="eyebrow"><span></span> TU PRÓXIMO DESCUBRIMIENTO</p><h2>Explora nuestra tierra</h2><p>Encuentra lugares para visitar en Huacho y sus alrededores.</p></div><div class="list-search"><span class="search-icon" aria-hidden="true"></span><input type="search" id="destinationSearch" aria-label="Buscar destinos" placeholder="Buscar lugares"></div></div>
+  <div class="filterbar" id="filters" aria-label="Filtrar por categoría"></div>
+  <p class="result-count" id="resultCount" aria-live="polite"></p>
+  <div class="cards" id="destinations"></div>
+  <div class="empty" id="empty" hidden><h3>No encontramos lugares</h3><p>Prueba con otra palabra o categoría.</p><button id="clearSearch">Limpiar filtros</button></div>
+</section>
+<section class="history" id="historias">
+  <div class="wrap">
+    <div class="section-heading"><div><p class="eyebrow"><span></span> MEMORIA VIVA</p><h2>Historias que nos pertenecen</h2><p>Del pasado prehispánico a la ciudad que conocemos hoy.</p></div></div>
+    <div class="stories" id="stories"></div>
+  </div>
+</section>
+<section class="wrap food" id="gastronomia">
+  <div class="food-intro"><p class="eyebrow"><span></span> SABORES DE CASA</p><h2>Una cultura<br>que también se <em>saborea.</em></h2><p>Los platos tradicionales son una forma de conocer a Huacho y conservar su identidad.</p></div>
+  <div class="food-list" id="food"></div>
+</section>
+<section id="acerca" class="about">
+  <div class="wrap about-inner"><div class="about-mark"><span class="brand-icon big" aria-hidden="true"><i></i></span></div><div><p class="eyebrow light"><span></span> UN PROYECTO PARA HUACHO</p><h2>Conocer es el primer paso<br>para valorar.</h2><p>Huacho en el Tiempo es una iniciativa independiente de divulgación turística y cultural. Busca reunir lugares, relatos y fuentes que ayuden a residentes y visitantes a descubrir el patrimonio del Norte Chico.</p><a href="#fuentes" class="hero-link">Consulta nuestras fuentes y créditos</a></div></div>
+</section>
+<section class="wrap sources" id="fuentes"><h2>Fuentes y créditos</h2><p>Los textos son resúmenes originales de fuentes documentales. Confirma horarios, tarifas y condiciones de visita con las entidades responsables antes de viajar.</p><details><summary>Fuentes documentales y fotografías</summary><ul id="credits"></ul><p>Fotografías recortadas visualmente y optimizadas en formato WebP. Conservan su licencia indicada.</p></details></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true"><i></i></span><span>Huacho<span class="brand-sub">EN EL TIEMPO</span></span></a><p>Turismo · Historia · Patrimonio<br><small>Guía independiente, no es un portal oficial.</small></p><div><a href="#destinos">Destinos</a><a href="#historias">Historias</a><a href="admin.html">Editor local</a></div></div></footer>
+<dialog id="detail"><button class="close-dialog" id="closeDetail" aria-label="Cerrar ficha">×</button><div id="detailContent"></div></dialog>
+<noscript><p>Activa JavaScript para usar el buscador y consultar las fichas.</p></noscript>
+</body>
+</html>

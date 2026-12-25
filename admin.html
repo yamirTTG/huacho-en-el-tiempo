@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Editor local | Huacho en el Tiempo</title><link rel="stylesheet" href="estilos.css"><link rel="stylesheet" href="admin.css"><script src="contenidos.js" defer></script><script src="comun.js" defer></script><script src="admin.js" defer></script></head>
+<body class="admin-page">
+<header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><span class="brand-icon"><i></i></span><span>Huacho<span class="brand-sub">EN EL TIEMPO</span></span></a><a href="index.html" class="btn">Ver sitio</a></div></header>
+<main class="wrap admin">
+  <p class="eyebrow"><span></span> GESTIÓN DE CONTENIDOS</p><h1>Editor local</h1><p class="admin-lede">Agrega, modifica y organiza destinos, historias y gastronomía sin escribir código.</p>
+  <aside class="notice"><strong>Modo borrador local</strong><p>Las modificaciones se guardan solo en este navegador. Para que sean visibles a otros visitantes, exporta el archivo de contenidos y reemplázalo en tu sitio antes de publicar. Este editor no tiene contraseña ni base de datos en línea.</p></aside>
+  <div class="admin-tools"><button id="newEntry" class="solid">+ Nueva ficha</button><button id="backup" class="outline">Exportar respaldo JSON</button><button id="exportJs" class="outline">Exportar contenidos.js</button><label class="outline filelabel">Importar JSON<input id="importFile" type="file" accept=".json,application/json" hidden></label><button id="reset" class="outline danger">Restaurar versión inicial</button></div>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div class="admin-layout">
+    <section class="admin-panel list-panel"><div class="panel-head"><h2>Mis fichas</h2><label class="sr" for="collection">Sección</label><select id="collection"><option value="destinos">Destinos</option><option value="historias">Historias</option><option value="gastronomia">Gastronomía</option></select><input id="adminSearch" type="search" placeholder="Buscar ficha" aria-label="Buscar ficha"></div><div id="entryList"></div></section>
+    <section class="admin-panel edit-panel" id="editPanel"><div class="panel-head"><h2 id="formTitle">Nueva ficha</h2><p>Los campos con * son obligatorios.</p></div>
+      <form id="entryForm">
+        <div class="form-grid">
+          <label>Título *<input name="titulo" required placeholder="Ej. Playa El Paraíso"></label>
+          <label>Categoría *<input name="categoria" required placeholder="Ej. Playas"></label>
+          <label class="full">Ubicación *<input name="ubicacion" required placeholder="Ej. Huacho · Playa Chica"></label>
+          <label class="full">Descripción breve *<textarea name="resumen" rows="3" required placeholder="Texto que aparecerá en la tarjeta."></textarea></label>
+          <label class="full">Historia o descripción completa *<textarea name="texto" rows="6" required placeholder="Cuenta por qué este lugar es importante."></textarea></label>
+          <label class="full">Ruta o URL de imagen<input name="imagen" placeholder="assets/mi-foto.webp o https://..."></label>
+          <label class="full">O agrega una fotografía propia (JPG/PNG/WebP, máx. 1,5 MB)<input id="photoUpload" type="file" accept="image/jpeg,image/png,image/webp"></label>
+          <div class="full preview-box"><div id="imagePreview">Sin fotografía</div><button type="button" id="removeImage" class="outline">Quitar imagen</button></div>
+          <label class="full">Descripción de la foto (accesibilidad)<input name="alt" placeholder="Lo que se ve en la foto"></label>
+          <label>Autor y licencia de foto<input name="credito" placeholder="Ej. Tu nombre · foto propia"></label>
+          <label>Enlace a foto original<input name="fotoFuente" placeholder="https://..."></label>
+          <label class="full">Enlace a licencia de foto<input name="licencia" placeholder="https://..."></label>
+          <label>Nombre de fuente documental<input name="fuenteNombre" placeholder="Ej. MINCETUR"></label>
+          <label>Enlace a fuente documental<input name="fuente" placeholder="https://..."></label>
+          <label class="full destination-only">Nombre o dirección en Google Maps<input name="mapa" placeholder="Ej. Playa El Paraíso, Huacho, Perú"></label>
+          <label class="full destination-only">Recomendaciones para la visita<textarea name="consejo" rows="3"></textarea></label>
+        </div>
+        <div class="form-actions"><button type="submit" class="solid">Guardar borrador local</button><button type="button" class="outline" id="cancel">Cancelar</button><button type="button" class="outline danger" id="deleteEntry" hidden>Eliminar ficha</button></div>
+      </form>
+    </section>
+  </div>
+  <section class="instructions"><h2>Cómo publicar tus cambios</h2><ol><li>Guarda tus fichas y descarga un respaldo JSON.</li><li>Pulsa <strong>Exportar contenidos.js</strong> para descargar el archivo listo para publicar.</li><li>Sustituye el archivo <code>contenidos.js</code> de tu copia del proyecto y vuelve a publicar. Si usas Sites, puedes adjuntar el archivo exportado en este chat y pedir que se actualice el sitio.</li></ol><p>Las fotografías incluidas por carga directa se guardan en ese archivo. Para muchas imágenes, usa archivos en la carpeta <code>assets</code> y guarda respaldos.</p></section>
+</main>
+</body>
+</html>
