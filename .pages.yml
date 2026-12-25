@@ -1,0 +1,70 @@
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: destinos
+    label: Destinos turísticos
+    type: file
+    path: datos/destinos.json
+    list: true
+    fields:
+      - {name: id, label: Identificador, type: string, hidden: true}
+      - {name: titulo, label: Título, type: string, required: true}
+      - {name: categoria, label: Categoría, type: string, required: true}
+      - {name: ubicacion, label: Ubicación, type: string, required: true}
+      - {name: resumen, label: Descripción breve, type: text, required: true}
+      - {name: texto, label: Historia o descripción completa, type: text, required: true}
+      - {name: imagen, label: Fotografía, type: image}
+      - {name: alt, label: Descripción de fotografía, type: string}
+      - {name: credito, label: Autor y licencia, type: string}
+      - {name: fotoFuente, label: Enlace a foto original, type: string}
+      - {name: licencia, label: Enlace a licencia, type: string}
+      - {name: fuenteNombre, label: Fuente documental, type: string}
+      - {name: fuente, label: Enlace de fuente documental, type: string}
+      - {name: mapa, label: Ubicación en Google Maps, type: string}
+      - {name: consejo, label: Recomendaciones, type: text}
+
+  - name: historias
+    label: Historias de Huacho
+    type: file
+    path: datos/historias.json
+    list: true
+    fields:
+      - {name: id, label: Identificador, type: string, hidden: true}
+      - {name: titulo, label: Título, type: string, required: true}
+      - {name: categoria, label: Categoría, type: string, required: true}
+      - {name: ubicacion, label: Ubicación, type: string, required: true}
+      - {name: resumen, label: Descripción breve, type: text, required: true}
+      - {name: texto, label: Historia o descripción completa, type: text, required: true}
+      - {name: imagen, label: Fotografía, type: image}
+      - {name: alt, label: Descripción de fotografía, type: string}
+      - {name: credito, label: Autor y licencia, type: string}
+      - {name: fotoFuente, label: Enlace a foto original, type: string}
+      - {name: licencia, label: Enlace a licencia, type: string}
+      - {name: fuenteNombre, label: Fuente documental, type: string}
+      - {name: fuente, label: Enlace de fuente documental, type: string}
+      - {name: mapa, label: Ubicación en Google Maps, type: string}
+      - {name: consejo, label: Recomendaciones, type: text}
+
+  - name: gastronomia
+    label: Gastronomía
+    type: file
+    path: datos/gastronomia.json
+    list: true
+    fields:
+      - {name: id, label: Identificador, type: string, hidden: true}
+      - {name: titulo, label: Título, type: string, required: true}
+      - {name: categoria, label: Categoría, type: string, required: true}
+      - {name: ubicacion, label: Ubicación, type: string, required: true}
+      - {name: resumen, label: Descripción breve, type: text, required: true}
+      - {name: texto, label: Historia o descripción completa, type: text, required: true}
+      - {name: imagen, label: Fotografía, type: image}
+      - {name: alt, label: Descripción de fotografía, type: string}
+      - {name: credito, label: Autor y licencia, type: string}
+      - {name: fotoFuente, label: Enlace a foto original, type: string}
+      - {name: licencia, label: Enlace a licencia, type: string}
+      - {name: fuenteNombre, label: Fuente documental, type: string}
+      - {name: fuente, label: Enlace de fuente documental, type: string}
+      - {name: mapa, label: Ubicación en Google Maps, type: string}
+      - {name: consejo, label: Recomendaciones, type: text}
