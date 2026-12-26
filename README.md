@@ -1,5 +1,5 @@
 # Huacho en el Tiempo
-**Guía de turismo, historia y patrimonio.** Versión 1.1 · gestión con Pages CMS · diciembre de 2026.
+**Guía de turismo, historia y patrimonio.** Versión 1.2 · gestión con Pages CMS · diciembre de 2026.
 
 ## 1. Identidad
 Nombre: Huacho en el Tiempo. Lema: Un lugar, mil historias.
@@ -39,7 +39,7 @@ No almacenar contraseñas ni información privada en archivos públicos.
 
 ## 7. Créditos
 Todos los artículos y fichas incluyen enlaces a sus fuentes documentales. Los datos de acceso, horarios y tarifas no se han confirmado en campo; no se inventaron.
-Imágenes: Wikimedia Commons; convertidas a WebP, redimensionadas y recortadas visualmente en la interfaz.
+Imágenes originales de la versión 1.1: Wikimedia Commons; convertidas a WebP, redimensionadas y recortadas visualmente en la interfaz.
 - malecon.webp: Ando21, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_Roca_-_Huacho.jpg
 - hero.webp: Afrikaeditx, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Playa_Huacho.jpg
 - chorrillos.webp: Ditafel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Playa_Chorrillos_de_Huacho.jpg
@@ -50,3 +50,27 @@ Imágenes: Wikimedia Commons; convertidas a WebP, redimensionadas y recortadas v
 - lachay.webp: Marlith Calderón Babilonia, CC BY 2.5 ES, https://commons.wikimedia.org/wiki/File:Lomas_de_Lachay.jpg
 Licencias: https://creativecommons.org/licenses/by-sa/4.0/ · https://creativecommons.org/licenses/by-sa/3.0/ · https://creativecommons.org/licenses/by/2.5/es/
 Los recursos fotográficos mantienen sus licencias; las versiones adaptadas respetan los términos aplicables. Playa Chica: fotografía proporcionada por el usuario en el editor (autor y licencia pendientes de identificar). Verificar sus derechos antes de publicar.
+
+
+## 8. Actualización 1.2 — 26 de diciembre de 2026
+Se incorporan 16 fichas nuevas, para un total de 23 destinos; se mantienen las siete fichas anteriores, historias, gastronomía, diseño, código y configuración de Pages CMS. La cobertura distingue Huacho, otros distritos de Huaura y los sitios cercanos del Norte Chico (Caral y Áspero, provincia de Barranca).
+
+Fuentes documentales: MINCETUR, Ministerio de Cultura, Zona Arqueológica Caral, SERNANP, FONDEPES, gobierno regional, fuentes eclesiásticas y repositorio de la UNJFSC. Las fichas incluyen su enlace documental y una búsqueda de ubicación en Google Maps. Horarios, tarifas, accesos y condiciones de visita no se han comprobado sobre el terreno.
+
+Fotografías nuevas: versiones de consulta obtenidas de Wikimedia Commons, guardadas en el repositorio como JPEG o PNG (tamaño/formato adaptado cuando corresponde; recorte visual en la interfaz). Cada ficha indica autor, licencia y enlace al archivo original. Se reutiliza malecon.webp. La imagen del puerto es histórica (1940), no una fotografía actual. Créditos:
+- `assets/v12-plaza.jpg`: Ditafel · CC BY-SA 3.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_Huacho.jpg · https://creativecommons.org/licenses/by-sa/3.0/
+- `assets/v12-catedral.png`: MelitoVive · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Catedral_San_Bartolom%C3%A9.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/malecon.webp`: Ando21 · CC BY-SA 4.0 · versión WebP existente. https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_Roca_-_Huacho.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-puerto-historico.png`: Autor no identificado (1940); retoque de NearEMPTiness · Dominio público · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Puerto_de_Huacho,_Algodon_listo.webp · https://creativecommons.org/publicdomain/mark/1.0/
+- `assets/v12-casona-pittaluga.jpg`: Chincherrol (Eduardo Díaz Díaz) · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Fachada_Principal_de_la_Casona_Pittaluga.Huacho,Lima,Per%C3%BA.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-museo-huacho.jpg`: Ditafel · CC BY-SA 3.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Antigua_Estaci%C3%B3n_de_Trenes_Huacho_-_Anc%C3%B3n.jpg · https://creativecommons.org/licenses/by-sa/3.0/
+- `assets/v12-mercado-central.jpg`: Ando21 · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Mercado_Central_-_Huacho.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-paraiso.jpg`: Aguitadetiempo · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Humedal_El_Paraiso,_Huacho.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-carquin.jpg`: Yachaqruna · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Caleta_de_Carqu%C3%ADn.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-san-pedro-carquin.jpg`: Yachaqruna · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Church_of_Carquin.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-museo-hualmay.jpg`: BrankoMarinovic99 · CC0 1.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Museo_Muncipal_de_Hualmay_(Provincia_de_Huaura,_Lima).jpg · https://creativecommons.org/publicdomain/zero/1.0/
+- `assets/v12-plaza-hualmay.jpg`: BrankoMarinovic99 · CC0 1.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Acto_c%C3%ADvico_en_la_plaza_Mayor_de_Hualmay_frente_a_la_iglesia_de_San_Isidro_Labrador.jpg · https://creativecommons.org/publicdomain/zero/1.0/
+- `assets/v12-sayan.jpg`: Muni Sayán · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Iglesia_de_Say%C3%A1n_2023.jpg · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-isla-don-martin.png`: Shizugo · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Isla_Don_Mart%C3%ADn.JPG · https://creativecommons.org/licenses/by-sa/4.0/
+- `assets/v12-caral.jpg`: Paulo JC Nogueira · CC BY-SA 3.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Cidade_Sagrada_de_Caral,_Supe_-_Peru_-_panoramio_(18).jpg · https://creativecommons.org/licenses/by-sa/3.0/
+- `assets/v12-aspero.png`: Dravinia · CC BY-SA 4.0 · versión de consulta (tamaño/formato adaptados). https://commons.wikimedia.org/wiki/File:Aspero.jpg · https://creativecommons.org/licenses/by-sa/4.0/
